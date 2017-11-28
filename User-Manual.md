@@ -15,4 +15,6 @@ But you need to take into account, that all the SmartObjects, which will be subs
 
 ## Configuration of the Service Instance
 After you ran the installer, you will have a pre-configured Service Instance, installed on your K2 Server. But you can configure the Service Instance manually. Below you can see the description of the Service Instance Configuration parameters:
-- **SMO System Name** - this is the system name of the SmartObject, which will contain your dynamic placeholders and the associated ADO.NET queries. In the test package this System SMO is called _K2Field_EmailTemplate_SMO_Placeholders_. For a detailed explanation of the Schema for such SMO, please, see the section below;
+
+
+
