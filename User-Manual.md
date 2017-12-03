@@ -48,4 +48,24 @@ After you run the installer, you will have a pre-configured Service Instance, in
    }
 ]
 ```
-
+Below you can find the explanation of the json:
+- SoName - a unique name of your ServiceObject;
+- Properties - a list of properties, which will be returned from ADO.NET query and mapped to the returned columns:
+  - Name - Name of your property, which should be unique within 1 ServiceObject;
+  - Type - Type of your property, returned from ADO.NET query. Here are the available SmartObject property types:
+    - Text
+    - Memo
+    - Number
+    - Decimal
+    - Autonumber
+    - YesNo
+    - DateTime
+    - Image
+    - File
+    - MultiValue
+    - Xml
+    - HyperLink
+    - Guid
+    - AutoGuid
+    - Date
+    - Time
