@@ -28,6 +28,7 @@ After doing this, you will see the following structure of your Service Instance:
 3. Add a DropDown control onto your view and map it to the newly created SmartObject:
 ![](https://github.com/dudelis/k2-ado.net-helper/blob/master/Images/Wiki_DropDownConfiguration.png)
 4. Add the following Ado.Net query field, which is used as an input parameter to populate the Listing control:
+
 `SELECT DISTINCT [Value] AS [Value], [Name] AS [DisplayName] FROM Test_Smo_ValuesForDropDown`
 ![](https://github.com/dudelis/k2-ado.net-helper/blob/master/Images/Wiki_PopulateRuleConfiguration.png)
 5. Open your view and check the values in the dropdown control:
